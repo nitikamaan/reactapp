@@ -1,0 +1,189 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌞 LIGHT MODE BACKGROUND */
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  padding: 20px;
+}
+
+/* 🌙 DARK MODE BACKGROUND */
+.app.dark {
+  background: linear-gradient(135deg, #0a192f, #112240);
+}
+
+/* 💎 CARD */
+.card {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  background: #ffffff;
+  color: #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  position: relative;
+  transition: 0.3s;
+}
+
+/* 🌙 DARK CARD */
+.dark .card {
+  background: #0f2747;
+  color: #e6f1ff;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* 🌙 TOGGLE BUTTON */
+.toggle {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  color: #3b82f6;
+}
+
+.dark .toggle {
+  color: #64ffda;
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+.inputs input {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.inputs input::placeholder {
+  color: #94a3b8;
+}
+
+/* DARK INPUTS */
+.dark .inputs input {
+  background: #112240;
+  color: #e6f1ff;
+}
+
+.dark .inputs input::placeholder {
+  color: #8892b0;
+}
+
+/* BUTTON */
+.calc-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calc-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(59,130,246,0.4);
+}
+
+/* RESULT */
+.result {
+  margin-top: 25px;
+}
+
+/* BMI VALUE */
+.bmi-value {
+  font-size: 2.6rem;
+  font-weight: bold;
+}
+
+/* STATUS */
+.status {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* 📈 SCALE BAR */
+.scale {
+  position: relative;
+  height: 10px;
+  border-radius: 10px;
+  background: linear-gradient(to right,
+    #ff9800,   /* Underweight */
+    #00e676,   /* Normal */
+    #ff5252    /* Overweight */
+  );
+  margin: 15px 0;
+}
+
+/* INDICATOR DOT */
+.indicator {
+  position: absolute;
+  top: -5px;
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+  transition: 0.4s ease;
+}
+
+/* LABELS */
+.labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.dark .labels {
+  color: #8892b0;
+}
+
+/* ADVICE TEXT */
+.advice {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  .bmi-value {
+    font-size: 2.2rem;
+  }
+}
